@@ -13,9 +13,10 @@
     "lint": "tsc -b --pretty false"
   },
   "dependencies": {
+    "ag-charts-community": "^14.2.0",
+    "ag-charts-react": "^14.2.0",
     "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "recharts": "^3.10.1"
+    "react-dom": "^19.2.8"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^7.0.1",

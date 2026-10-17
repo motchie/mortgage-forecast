@@ -1,0 +1,95 @@
+/* Based on dads-markdown-20260909: typography, color, toc, button,
+   table, heading and disclosure. Applied only to external/private data. */
+.private-dashboard {
+  --ink: #1a1a1a;
+  --muted: #4d4d4d;
+  --blue: #0031d8;
+  --border: #767676;
+  color: var(--ink);
+  background: #fff;
+  font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-size: 1rem;
+  line-height: 1.75;
+  letter-spacing: .02em;
+  overflow-wrap: anywhere;
+}
+
+.private-dashboard :is(h1, h2, h3) {
+  font-family: inherit;
+  line-height: 1.5;
+  letter-spacing: .02em;
+  scroll-margin-top: 24px;
+}
+.private-dashboard h1 { font-size: clamp(1.75rem, 3.5vw, 2.5rem); }
+.private-dashboard .section-heading h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+.private-dashboard .site-header { border-bottom: 4px solid var(--blue); }
+.private-dashboard a { color: var(--blue); text-decoration: underline; text-underline-offset: .2em; }
+.private-dashboard a:visited { color: #6b30a1; }
+.private-dashboard a:hover { text-decoration-thickness: .15em; }
+.private-dashboard :focus-visible {
+  outline: 4px solid #000;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 7px #ffd43d;
+}
+.private-dashboard .skip-link {
+  position: absolute;
+  top: 8px;
+  left: 16px;
+  z-index: 10;
+  padding: 12px 24px;
+  background: #fff;
+  transform: translateY(-200%);
+}
+.private-dashboard .skip-link:focus { transform: translateY(0); }
+.private-dashboard .page-toc { margin-top: 32px; padding: 24px; border: 1px solid var(--border); }
+.private-dashboard .page-toc h2 { margin-bottom: 12px; font-size: 1.25rem; }
+.private-dashboard .page-toc ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 32px; margin: 0; padding-left: 24px; }
+.private-dashboard .page-toc a { display: inline-block; padding: 8px 0; min-height: 44px; }
+
+.private-dashboard :is(.site-header > p, .eyebrow, .section-kicker, .metric dt,
+  .loan-card-title p, .scenario-kind, .scope-picker, .inline-alert, .chart-heading p,
+  .chart-legend, .chart-axis-unit, .scroll-hint, .warning-list p, .source-list p, footer) {
+  font-size: 1rem;
+}
+.private-dashboard :is(.section-heading p:last-child, .scenario-description,
+  .site-header > p, .metric dt, .data-list dt, .loan-card-title p, .scenario-kind,
+  .scope-picker, .chart-heading p, .chart-legend, .chart-axis-unit, .scroll-hint,
+  .validation-list p, .warning-list p, .source-list p, footer) { color: var(--muted); }
+.private-dashboard :is(.eyebrow, .section-kicker) { color: var(--blue); letter-spacing: .04em; }
+.private-dashboard :is(.status-chip, .cap-label, .severity, .table-warning, .result-warning-row dt small) { font-size: .875rem; }
+.private-dashboard .metric-primary { background: #00118f; border-color: #00118f; }
+.private-dashboard .metric.metric-primary dt { color: #fff; }
+.private-dashboard .metric dd { font-size: clamp(1.5rem, 2.5vw, 2rem); }
+.private-dashboard :is(.metric, .loan-card, .scenario-card, .chart-card,
+  .status-summary, .validation-list article, .cap-table, .source-list article) { border-color: var(--border); }
+.private-dashboard .forecast-block { background: #f2f5ff; }
+.private-dashboard .section-block { border-top-color: var(--border); }
+.private-dashboard .section-heading { max-width: 48rem; }
+.private-dashboard :is(.text-button, .scope-picker select, .card-warnings summary) {
+  min-height: 48px;
+  padding: 10px 16px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: #fff;
+}
+.private-dashboard .scope-picker { min-width: 0; }
+.private-dashboard .scope-picker select { width: 100%; color: var(--ink); }
+.private-dashboard .text-button { color: var(--blue); border-color: var(--blue); }
+.private-dashboard :is(.text-button, .card-warnings summary):hover { background: #e8edff; text-decoration: underline; }
+.private-dashboard .source-list a { display: inline-block; padding-block: 10px; min-height: 44px; }
+.private-dashboard th, .private-dashboard td { padding: 16px; border-bottom-color: var(--border); }
+.private-dashboard thead th { font-size: 1rem; color: var(--ink); background: #e8edff; }
+.private-dashboard tbody tr:nth-child(even) { background: #f5f5f5; }
+.private-dashboard tbody tr:hover { background: #e8edff; }
+
+@media (max-width: 720px) {
+  .private-dashboard .page-toc { padding: 20px; }
+  .private-dashboard .page-toc ul { grid-template-columns: 1fr; }
+  .private-dashboard .metric { grid-column: 1 / -1; }
+}
+@media (forced-colors: active) {
+  .private-dashboard { background: Canvas; color: CanvasText; }
+  .private-dashboard :focus-visible { outline-color: Highlight; box-shadow: none; }
+  .private-dashboard .metric-primary { background: Canvas; color: CanvasText; border-color: CanvasText; }
+  .private-dashboard .metric.metric-primary dt { color: CanvasText; }
+}
