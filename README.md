@@ -4,24 +4,24 @@
 local-firstダッシュボードです。Python計算エンジンとReactダッシュボードを分離し、画面は
 生成済み `forecast.json` だけを表示します。
 
-この公開repositoryに含まれる住宅ローンデータは、実在の契約と関係のない人工sampleです。
+この公開repositoryに含まれる住宅ローンデータは、実在の契約と関係のないサンプルデータです。
 
 > **Status: pre-release / experimental.** 個別商品の実績検証なしに、銀行商品全般へ適用できる
 > 安定版とは位置付けていません。
 
-**[人工サンプルデータの公開デモを見る](https://mortgage-demo.motchie.com/)**
+**[サンプルデータの公開デモを見る](https://mortgage-demo.motchie.com/)**
 
-公開デモに表示される金額・日付・契約条件はすべて人工データであり、実在する契約や金融機関とは
+公開デモに表示される金額・日付・契約条件はすべて架空のサンプルデータであり、実在する契約や金融機関とは
 関係ありません。mainへpushされた公開コードは、sample data限定のGitHub Actionsを通じて
 GitHub Pagesへ自動デプロイされます。
 
 ## 画面イメージ
 
-![人工サンプルデータを表示した住宅ローン予測ダッシュボード。ローンの現在地として、現在残高1,400万円、月返済額6万5,000円、返済済み元金600万円、元金返済率30%などをカードで表示している。](docs/images/dashboard-sample.png)
+![サンプルデータを表示した住宅ローン予測ダッシュボード。ローンの現在地として、現在残高1,400万円、月返済額6万5,000円、返済済み元金600万円、元金返済率30%などをカードで表示している。](docs/images/dashboard-sample.png)
 
-実在の契約とは関係のない、公開repository内の人工sampleから生成した画面です。
+実在の契約とは関係のない、公開repository内のサンプルデータから生成した画面です。
 
-![人工サンプルの残高推移。AG Chartsで4つの金利シナリオを比較し、開始時と最終時点の値を引き出し線付きで表示している。](docs/images/dashboard-charts-sample.png)
+![サンプルデータの残高推移。AG Chartsで4つの金利シナリオを比較し、開始時と最終時点の値を引き出し線付きで表示している。](docs/images/dashboard-charts-sample.png)
 
 グラフはAG Chartsを使用し、主要ポイントを常時表示します。キーボード操作と数値表でも値を確認できます。
 画面の配色はライト・ダーク・端末設定から選べます。表示対象と配色は、選択後に「変更する」ボタンで反映します。
@@ -215,7 +215,7 @@ dashboard:
 
 ## Tests
 
-公開repoのunit、人工golden、generic rule tests:
+公開repoのunit、サンプルデータによるgolden、generic rule tests:
 
 ```bash
 pytest
@@ -301,7 +301,7 @@ MORTGAGE_ALLOW_EXTERNAL_BUILD=I_UNDERSTAND npm run build
 ```text
 mortgage/       Python計算エンジン
 dashboard/      React / TypeScript / Vite
-sample-data/    実在契約と無関係な人工データ
+sample-data/    実在契約と無関係な架空のサンプルデータ
 schemas/        forecast JSON Schema
 tests/          public testsとoptional private test hook
 docs/           data分離・アクセシビリティ文書

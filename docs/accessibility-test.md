@@ -6,7 +6,7 @@
 ## private版のDADSを参考にした改善
 
 外部データ（`data_source.type: external`）では、`dashboard/src/private-accessibility.css` と
-ページ目次を適用します。人工サンプルでは従来の外観を使用します。
+ページ目次を適用します。サンプルデータでは従来の外観を使用します。
 参照資料は、private repository内の `dads-markdown-20260909` に収録された
 `foundations/color/index.md`、`foundations/typography/index.md`、
 `components/toc/index.md`、`components/button/index.md`、`components/table/index.md` です。
@@ -22,7 +22,7 @@ DADSの公式コンポーネントを組み込んだものではなく、資料�
 - 本文16px相当、行間1.75、操作領域44px以上を基本とし、拡大しても操作できる
 - 320px幅でも表以外でページ全体の横スクロールが発生しない
 
-private版の自動テストにも人工データを使用し、目次・初期フォーカス・axeを確認します。
+private版の自動テストにも架空のサンプルデータを使用し、目次・初期フォーカス・axeを確認します。
 実際のスクリーンリーダーでの読み上げと拡大時の確認は、以下の手動項目で実施します。
 
 ## 金利仮定の説明

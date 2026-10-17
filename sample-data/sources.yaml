@@ -2,25 +2,25 @@ sources:
   - id: example-actual-schedule
     publisher: Example Lender
     type: actual
-    description: Artificial repayment schedule generated for this sample
+    description: Sample repayment schedule generated for this sample
     retrieved_at: 2026-08-15
 
   - id: example-payment-review
     publisher: Example Lender
     type: contractual
-    description: Artificial five-year payment review rule
+    description: Sample five-year payment review rule
     retrieved_at: 2026-08-15
 
   - id: example-interest-rule
     publisher: Example Lender
     type: contractual
-    description: Artificial whole-yen interest-bearing balance rule
+    description: Sample whole-yen interest-bearing balance rule
     retrieved_at: 2026-08-15
 
   - id: loan-rate-spread-inferred
     publisher: mortgage-forecast
     type: scenario
-    description: Artificial spread used only by the sample dataset
+    description: Sample spread used only by the sample dataset
     retrieved_at: 2026-08-15
 
   - id: payment-cap-rounding-unverified

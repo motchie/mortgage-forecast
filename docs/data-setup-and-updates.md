@@ -40,7 +40,7 @@ data/
 └─ sources.yaml
 ```
 
-人工データによる完全な記入例は [`sample-data/`](../sample-data/) にあります。実データfileを
+架空のサンプルデータによる完全な記入例は [`sample-data/`](../sample-data/) にあります。実データfileを
 public repository内へ作らず、[`examples/private-data-template/`](../examples/private-data-template/)
 を別のprivate directoryへコピーして使用してください。
 
@@ -104,7 +104,7 @@ dashboard:
 ### `actual/<loan-id>.csv`
 
 銀行の返済予定表・実績をgolden truthとして入力します。
-以下の数値はformat説明用の人工例です。
+以下の数値はformat説明用の架空の例です。
 
 ```csv
 date,payment,principal,interest,balance_after
@@ -168,7 +168,7 @@ loan YAMLの `repayment.payment_review.schedule.dates` に登録した見直し�
 loan YAMLの `interest_calculation.source_id` と `payment_review.schedule.source_id` に書いたIDは、
 `sources` 内にも同じIDで用意します。また、engineがwarningの根拠として使う
 `loan-rate-spread-inferred`、`payment-cap-rounding-unverified`、
-`unpaid-interest-review-unverified`、`final-payment-rounding-unverified` は、人工sampleのentryを
+`unpaid-interest-review-unverified`、`final-payment-rounding-unverified` は、サンプルデータのentryを
 雛形として残してください。実績根拠がないものを `contractual` へ変更してはいけません。
 
 銀行の公開商品page以外のprivate URL、local filesystem path、氏名や契約番号は書かないでください。
@@ -179,7 +179,7 @@ loan YAMLの `interest_calculation.source_id` と `payment_review.schedule.sourc
 2. private templateの構成をコピーし、上記5種類のfileを作る。
 3. まずloan YAMLの契約値と現在値を入力する。
 4. actual CSVとactual ratesを同じ返済期間について入力する。
-5. scenarioとsensitivityを人工sampleから独立した自分の仮定として入力する。
+5. scenarioとsensitivityをサンプルデータから独立した自分の仮定として入力する。
 6. sourcesへ根拠とverification statusを記録する。
 7. 次の1コマンドで検証・生成・dashboard起動を行う。
 

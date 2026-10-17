@@ -11,7 +11,7 @@ const warning: ModelWarning = {
   code: "UNVERIFIED_FINAL_PAYMENT",
   severity: "warning",
   scope: { loan_id: "example-loan", scenario_id: "stress" },
-  message: "Artificial warning for frontend tests",
+  message: "Sample warning for frontend tests",
   verification_status: "unverified",
   source_ids: ["example-unverified-rule"],
 };
@@ -196,7 +196,7 @@ const forecastFixture: ForecastDocument = {
       id: "example-source",
       publisher: "Example Lender",
       type: "actual",
-      description: "Artificial frontend test source",
+      description: "Sample frontend test source",
       retrieved_at: "2026-08-15",
     },
   ],

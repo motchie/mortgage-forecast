@@ -1,7 +1,7 @@
 # Mortgage Forecast Private Data
 
 このrepositoryは必ず**非公開（private）**にしてください。公開OSS側には計算コードと
-人工sampleだけを置き、個人の金融データはこのrepositoryで管理します。
+サンプルデータだけを置き、個人の金融データはこのrepositoryで管理します。
 
 ## 保存してよいもの
 

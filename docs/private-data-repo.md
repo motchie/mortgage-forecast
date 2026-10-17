@@ -1,6 +1,6 @@
 # Private data repository
 
-公開repoは `sample-data/` の人工データだけで動作します。実際の住宅ローン入力と銀行実績は、
+公開repoは `sample-data/` の架空のサンプルデータだけで動作します。実際の住宅ローン入力と銀行実績は、
 隣接するprivate repositoryへ分離してください。雛形は
 [`examples/private-data-template/`](../examples/private-data-template/) にあります。
 
