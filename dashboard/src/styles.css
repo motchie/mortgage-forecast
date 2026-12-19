@@ -1,5 +1,9 @@
+@import "gen-interface-jp/400.css";
+@import "gen-interface-jp/700.css";
+@import "gen-interface-jp/800.css";
+
 :root {
-  font-family: Inter, "Noto Sans JP", "Hiragino Sans", system-ui, sans-serif;
+  font-family: "Gen Interface JP", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
   color: #17211d;
   background: #f4f6f2;
   font-synthesis: none;
@@ -25,7 +29,7 @@ thead th { color: #42544c; background: #eef2ef; font-size: .78rem; letter-spacin
 .site-header { display: flex; justify-content: space-between; gap: 32px; align-items: end; padding: 46px 0 28px; border-bottom: 1px solid #cbd3cd; }
 .site-header > p { margin: 0; color: #526059; font-size: .86rem; white-space: nowrap; }
 .demo-notice { max-width: 680px; margin: 14px 0 0; padding: 10px 13px; color: #3f554c; background: #e7efe9; border-left: 4px solid #376453; font-size: .82rem; }
-h1 { margin-bottom: 0; font-family: Georgia, "Yu Mincho", serif; font-size: clamp(1.55rem, 3.3vw, 2.8rem); letter-spacing: -.035em; overflow-wrap: anywhere; }
+h1 { margin-bottom: 0; font-size: clamp(1.55rem, 3.3vw, 2.8rem); letter-spacing: -.035em; overflow-wrap: anywhere; }
 .eyebrow, .section-kicker { margin-bottom: 8px; color: #376453; font-size: .76rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
 .section-block { padding: 64px 0; border-top: 1px solid #cbd3cd; }
 .current-panel { padding: 46px 0 70px; }
@@ -51,14 +55,14 @@ h1 { margin-bottom: 0; font-family: Georgia, "Yu Mincho", serif; font-size: clam
 .loan-card, .scenario-card, .chart-card, .status-summary, .validation-list article { border: 1px solid #cbd3cd; background: #fff; }
 .loan-card, .scenario-card, .status-summary, .validation-list article { padding: 24px; }
 .loan-card-title, .scenario-title { display: flex; justify-content: space-between; align-items: start; gap: 16px; }
-.loan-card-title p, .scenario-kind { margin-bottom: 5px; color: #5d6d65; font-size: .76rem; font-weight: 750; letter-spacing: .04em; }
+.loan-card-title p, .scenario-kind { margin-bottom: 5px; color: #5d6d65; font-size: .76rem; font-weight: 800; letter-spacing: .04em; }
 .loan-card-title h3, .scenario-title h3 { margin-bottom: 18px; }
-.status-chip, .cap-label, .severity { display: inline-flex; width: fit-content; border-radius: 999px; font-size: .7rem; font-weight: 850; letter-spacing: .04em; }
+.status-chip, .cap-label, .severity { display: inline-flex; width: fit-content; border-radius: 999px; font-size: .7rem; font-weight: 800; letter-spacing: .04em; }
 .status-chip { padding: 4px 9px; color: #315d4e; background: #e4eee9; }
 .data-list { margin: 0; }
 .data-list > div { display: flex; justify-content: space-between; gap: 20px; padding: 9px 0; border-top: 1px solid #e1e6e2; }
 .data-list dt { color: #5d6a64; }
-.data-list dd { margin: 0; text-align: right; font-weight: 750; font-variant-numeric: tabular-nums; }
+.data-list dd { margin: 0; text-align: right; font-weight: 800; font-variant-numeric: tabular-nums; }
 
 .forecast-block { padding-inline: 24px; background: #eef2ef; }
 .scope-picker { min-width: 210px; display: grid; gap: 6px; color: #42544c; font-size: .78rem; font-weight: 800; }
@@ -84,12 +88,12 @@ h1 { margin-bottom: 0; font-family: Georgia, "Yu Mincho", serif; font-size: clam
 .chart-heading p { color: #5d6a64; font-size: .86rem; }
 .chart-frame { width: 100%; height: 310px; }
 .chart-legend { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 0 0 8px; padding: 0; color: #4b5b54; font-size: .78rem; list-style: none; }
-.chart-axis-unit { margin: 0 0 4px; color: #526059; font-size: .76rem; font-weight: 750; }
+.chart-axis-unit { margin: 0 0 4px; color: #526059; font-size: .76rem; font-weight: 800; }
 .line-key { width: 25px; display: inline-block; margin-right: 6px; border-top: 3px solid #1b5a47; vertical-align: middle; }
 .line-key-2 { border-color: #356f92; border-top-style: dashed; }
 .line-key-3 { border-color: #8a611c; border-top-style: dotted; }
 .line-key-4 { border-color: #744d6a; border-top-style: dashed; }
-.text-button { min-height: 38px; padding: 6px 12px; color: #174f3e; background: #fff; border: 1px solid #54786b; font-weight: 750; cursor: pointer; }
+.text-button { min-height: 38px; padding: 6px 12px; color: #174f3e; background: #fff; border: 1px solid #54786b; font-weight: 800; cursor: pointer; }
 .chart-table { margin-top: 18px; max-height: 320px; }
 .table-scroll { max-width: 100%; overflow-x: auto; overflow-y: hidden; overscroll-behavior-inline: contain; scrollbar-gutter: stable; }
 .table-scroll:focus-visible { outline-offset: 2px; }
@@ -100,7 +104,7 @@ h1 { margin-bottom: 0; font-family: Georgia, "Yu Mincho", serif; font-size: clam
 
 .sensitivity-layout { display: grid; gap: 24px; }
 .status-layout { display: grid; grid-template-columns: minmax(280px, .85fr) minmax(0, 1.6fr); gap: 16px; }
-.status-pass { width: fit-content; margin-bottom: 16px; padding: 5px 10px; color: #174f3e; background: #dfeee7; font-weight: 850; }
+.status-pass { width: fit-content; margin-bottom: 16px; padding: 5px 10px; color: #174f3e; background: #dfeee7; font-weight: 800; }
 .status-summary > strong { display: block; margin-bottom: 18px; font-size: 1.12rem; }
 .validation-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 .validation-list p { margin-bottom: 8px; color: #526059; }
