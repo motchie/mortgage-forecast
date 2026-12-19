@@ -19,6 +19,17 @@ afterEach(() => {
 });
 
 describe("住宅ローン予測ダッシュボード", () => {
+  it("返済リスクと感応度分析で今後の利息の集計期間を示す", async () => {
+    mockForecast();
+    render(<App />);
+    for (const name of ["金利仮定ごとの返済リスク", "一定金利の感応度分析"]) {
+      const region = within(await screen.findByRole("region", { name }));
+      expect(region.getAllByText("完済までに支払う利息の合計").length).toBeGreaterThan(0);
+      expect(region.getByText(/2026年9月20日の返済分から2045年4月20日の最終返済分まで/))
+        .toHaveTextContent("すでに支払った利息は含みません");
+    }
+  });
+
   it("現在金利の見出しにデータで指定した表示名を使う", async () => {
     const label = "現行金利を継続";
     mockForecast({
