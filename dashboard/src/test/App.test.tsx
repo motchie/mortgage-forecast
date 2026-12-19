@@ -19,6 +19,18 @@ afterEach(() => {
 });
 
 describe("住宅ローン予測ダッシュボード", () => {
+  it("現在金利の見出しにデータで指定した表示名を使う", async () => {
+    const label = "現行金利を継続";
+    mockForecast({
+      ...forecast,
+      scenarios: forecast.scenarios.map((scenario) =>
+        scenario.id === "current" ? { ...scenario, label } : scenario
+      ),
+    });
+    render(<App />);
+    expect(await screen.findByRole("heading", { name: label })).toBeInTheDocument();
+  });
+
   it("private版の目次で各見出しに到達でき、本文へスキップできる", async () => {
     mockForecast({ ...forecast, data_source: { type: "external" } });
     const { container } = render(<App />);
