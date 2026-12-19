@@ -55,7 +55,10 @@ export function AnnotatedChart({ title, series, xLabel, step = false }: { title:
   const background = appearance.forced ? "#fff" : appearance.dark ? "#1b2633" : "#fff";
   const options = useMemo<AgCartesianChartOptions<ChartPoint>>(() => ({
     height: layout.height, minWidth: 0,
-    theme: appearance.dark && !appearance.forced ? "ag-default-dark" : "ag-default",
+    theme: {
+      baseTheme: appearance.dark && !appearance.forced ? "ag-default-dark" : "ag-default",
+      params: { fontFamily: ["Gen Interface JP", "Noto Sans JP", "sans-serif"] },
+    },
     background: { fill: background },
     padding: { top: layout.top, right: layout.right, bottom: layout.bottom, left: layout.left },
     seriesArea: { padding: 0 },
